@@ -1,7 +1,7 @@
 # Curated AI coding repository fusion — design
 
 Date: 2026-10-02  
-Status: Approved by Han Linh for implementation  
+Status: Approved by hanlinh227-ship-it for implementation  
 Targets: `appvn553-byte/linhai-system-core`, `hanlinh227-ship-it/trading-api`
 
 ## Goal and boundaries
