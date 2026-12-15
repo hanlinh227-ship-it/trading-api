@@ -1,6 +1,6 @@
 # Curated AI coding repository fusion — implementation plan
 
-Approved by Han Linh on 2026-10-02. Work is isolated on `codex/curated-ai-repos-20261002` in each repository.
+Approved by hanlinh227-ship-it on 2026-10-02. Work is isolated on `codex/curated-ai-repos-20261002` in each repository.
 
 ## Core package
 
